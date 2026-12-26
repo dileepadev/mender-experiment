@@ -13,4 +13,4 @@ def test_halves_round_up():
     ("amount", "expected"), [("5", "$5.00"), ("1234.5", "$1,234.50"), ("0", "$0.00")]
 )
 def test_prices_have_two_decimals_and_separators(amount, expected):
-    assert money.format_price(Decimal(amount)) == expected
+    assert money.format_currency(Decimal(amount)) == expected

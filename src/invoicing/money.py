@@ -10,6 +10,6 @@ def to_cents(amount: Decimal) -> Decimal:
     return amount.quantize(CENT, rounding=ROUND_HALF_UP)
 
 
-def format_price(amount: Decimal) -> str:
+def format_currency(amount: Decimal) -> str:
     """Render an amount the way it appears on an invoice."""
     return f"${to_cents(amount):,}"
