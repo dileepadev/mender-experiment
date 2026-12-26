@@ -1,0 +1,14 @@
+# Opts this repository in to Mender. Set `enabled: false` to switch it off.
+version: 1
+enabled: true
+test_command: uv run --no-sync pytest
+lint_command: uv run --no-sync ruff check .
+sandbox:
+  image: ghcr.io/astral-sh/uv:python3.12-bookworm
+  setup_command: uv sync --locked --dev
+policy:
+  max_files_changed: 3
+  max_lines_changed: 60
+  allow_paths:
+    - "src/**"
+    - "tests/**"
