@@ -24,6 +24,7 @@ how often it would help on a real project. For that, see Mender's
 | `src/invoicing/` | Invoices, money, receipts, and payment reminders |
 | `tests/` | The tests, including the one Mender wrote |
 | `mender.yaml` | Opts the repository in to Mender, and limits what it may change |
+| `CHANGELOG.md` | What each release contains |
 
 ## Run the checks
 
